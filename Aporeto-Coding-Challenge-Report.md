@@ -38,6 +38,14 @@
 ### Unit Test Passed
 ![](https://github.com/sibicramesh/Aporeto-Coding-Challenge-2017/blob/master/Documentation/Unit_Passed.jpg)
 
+**Note:**
+
+* GitHub allows only 60 requestes per hour for unauthenticated users. Using OAuth you can elevate upto 5000 per hour. Use "/rate_limit" to check your current rate limit
+
+* Events API displays only 30 items but can extend upto a total of 300 using Pagination (https://developer.github.com/v3/#pagination)
+
+* No need to allow CORS manually through browser. Used CORS (https://www.npmjs.com/package/cors) package of NodeJS to allow CORS within the code
+
 ## References
 
 https://developer.github.com/v3/
