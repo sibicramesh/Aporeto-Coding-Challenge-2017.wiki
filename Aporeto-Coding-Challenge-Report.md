@@ -32,10 +32,10 @@
 
 ## Unit Testing
 
-### Unit Test Failed:
+### Unit Test Failed
 ![](https://github.com/sibicramesh/Aporeto-Coding-Challenge-2017/blob/master/Documentation/Unit_Failed.jpg)
 
-### Unit Test Passed:
+### Unit Test Passed
 ![](https://github.com/sibicramesh/Aporeto-Coding-Challenge-2017/blob/master/Documentation/Unit_Passed.jpg)
 
 ## References
