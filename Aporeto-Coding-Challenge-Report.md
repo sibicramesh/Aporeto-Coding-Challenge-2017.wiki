@@ -34,8 +34,6 @@
 
 ## References
 
-
-
 https://angularjs.org/
 
 https://nodejs.org/en/
